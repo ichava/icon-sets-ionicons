@@ -11,7 +11,7 @@
       "ionic"
     ],
     "version": "0.1.0",
-    "upstream_version": "8.1.0",
+    "upstream_version": "8.1.1",
     "type": "multi",
     "kind": "icon",
     "license": "MIT"
@@ -86,7 +86,7 @@
       "_ref": "v8.1.0",
       "_repository": "https://github.com/ionic-team/ionicons"
     },
-    "current_version": "8.1.0",
+    "current_version": "8.1.1",
     "version_check_url": "https://registry.npmjs.org/ionicons/latest",
     "license": "MIT",
     "update_command": {
