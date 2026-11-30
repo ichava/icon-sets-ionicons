@@ -13,7 +13,7 @@ Simtabi LLC packages and redistributes the icons. It did not draw them and claim
 
 - **Project**: [Ionicons](https://ionic.io/ionicons), source [github.com/ionic-team/ionicons](https://github.com/ionic-team/ionicons)
 - **Author**: Ionic
-- **Vendored version**: 8.1.0 of `ionicons` (`upstream.current_version` in `resources/assets/svg/config.json`), upstream ref `v8.1.0`
+- **Vendored version**: 8.1.1 of `ionicons` (`upstream.current_version` in `resources/assets/svg/config.json`), upstream ref `v8.1.1`
 - **Licence**: MIT, SHA-256 `c89dabc60b2e4e1a04b33bd7010b5a56bb4725ffe8c00d793a5ae009fbbfebd8`, recorded as `license.sha256` in `config.json`
 
 The MIT licence lets you use, modify and redistribute the icons, on one condition: the copyright notice and permission notice below go with every copy or substantial portion. This file and the licence text at [`resources/assets/svg/licenses/ionicons/LICENSE`](resources/assets/svg/licenses/ionicons/LICENSE) ship in the package so those conditions hold wherever the package goes. If you copy the SVGs out of the package, copy this notice with them.
@@ -28,7 +28,7 @@ No subset: the whole `dist/svg` directory. Upstream names carry the style as a s
 | `outline` | 421 | Stroked style |
 | `sharp` | 421 | Solid style with square corners |
 
-The upstream licence, verbatim from `LICENSE` at `v8.1.0`:
+The upstream licence, verbatim from `LICENSE` at `v8.1.1`:
 
 ```text
 The MIT License (MIT)
