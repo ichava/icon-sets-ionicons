@@ -1,9 +1,10 @@
 # ichava/icon-sets-ionicons
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-ionicons)](https://packagist.org/packages/ichava/icon-sets-ionicons)
 [![Tests](https://github.com/ichava/icon-sets-ionicons/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-ionicons/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-ionicons/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-ionicons/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-ionicons` is not on Packagist, and installs come from the GitHub tags.
 
 > Ionicons for the Ichava Laravel icon ecosystem: 1,357 SVGs across `filled` (515), `outline` (421), `sharp` (421), vendored from `ionicons`.
 

@@ -6,6 +6,7 @@ All notable changes to `ichava/icon-sets-ionicons` follow [Keep a Changelog](htt
 
 ### Changed
 
+- The README no longer shows a Packagist version badge. Packagist has no `ichava/icon-sets-ionicons`, so the badge rendered as "invalid" and claimed an install path that does not exist; a line under the badges says installs come from the GitHub tags.
 - Synced to `ionicons` 8.1.1. No SVG changed; the version keys, the attribution, the licence record and the docs name 8.1.1, whose `LICENSE` hashes the same.
 
 ## [0.1.0] - 2026-11-13
