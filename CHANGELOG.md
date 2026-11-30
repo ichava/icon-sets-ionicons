@@ -4,6 +4,10 @@ All notable changes to `ichava/icon-sets-ionicons` follow [Keep a Changelog](htt
 
 ## [Unreleased]
 
+### Changed
+
+- Synced to `ionicons` 8.1.1. No SVG changed; the version keys, the attribution, the licence record and the docs name 8.1.1, whose `LICENSE` hashes the same.
+
 ## [0.1.0] - 2026-11-13
 
 First release of `ichava/icon-sets-ionicons` (pack plan rank, owner decision of 2026-11-04 to ship every planned pack in v0.1.0).
